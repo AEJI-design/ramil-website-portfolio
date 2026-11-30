@@ -14,7 +14,7 @@
   <header class="demo-wrap demo-head">
     <a class="demo-brand" href="#top">NEAT &amp; KIND</a>
     <nav class="demo-nav" aria-label="Neat and Kind concept navigation">
-      <a href="#services">Services</a><a href="#process">How it works</a><a href="#questions">Good to know</a><a href="#inquiry">Inquiry</a>
+      <a href="#services">Services</a><a href="#process">How it works</a><a href="#questions">Good to know</a><a href="#inquiry">Inquiry</a><a href="#inquiry">Inquiry</a>
     </nav>
     <a class="back-link" href="../index.html#work">← Ramil’s portfolio</a>
   </header>
@@ -24,7 +24,7 @@
         <div class="eyebrow">Home care · Fictional service</div>
         <h1>A little more room to breathe.</h1>
         <p>A direct, practical page concept for a fictional home-care service. It helps visitors compare example services and understand what questions to ask before booking.</p>
-        <a class="demo-button" href="#services">View services <span aria-hidden="true">↓</span></a> <a class="demo-button secondary-service-cta" href="#inquiry">Send an inquiry <span aria-hidden="true">↘</span></a>
+        <a class="demo-button" href="#services">View services <span aria-hidden="true">↓</span></a> <a class="demo-button secondary-service-cta" href="#inquiry">Send an inquiry <span aria-hidden="true">↘</span></a> <a class="demo-button secondary-service-cta" href="#inquiry">Send an inquiry <span aria-hidden="true">↘</span></a>
       </div>
       <div class="service-art" role="img" aria-label="CSS illustration of a tidy home surrounded by simple leaf shapes">
         <span class="leaf a" aria-hidden="true"></span><span class="leaf b" aria-hidden="true"></span>
@@ -50,10 +50,28 @@
     <section class="demo-wrap demo-section" id="questions">
       <div class="service-questions"><div><div class="eyebrow">Before booking</div><h2>Good questions to answer.</h2></div>
         <div><p class="muted">Which areas are included? Are supplies provided? How are pets or access handled? A real service page should answer practical questions with verified policies.</p>
-        <p class="muted"><strong>Static-demo limits:</strong> no booking calendar, availability, quote form, payments or data collection. No terms, insurance or guarantees are represented.</p></div>
+        <p class="muted"><strong>Static-demo limits:</strong> no booking calendar, availability, pricing, payment or real home-care service is offered. Submissions remain disabled until the site owner connects a form endpoint. No terms, insurance or guarantees are represented.</p></div>
       </div>
     </section>
     <section class="demo-wrap demo-section">
+          <section class="demo-wrap demo-section" id="inquiry" aria-labelledby="inquiry-title">
+      <div class="inquiry-layout">
+        <div class="inquiry-intro">
+          <div class="eyebrow">A sample contact flow · Fictional business</div>
+          <h2 id="inquiry-title">Tell us what would help.</h2>
+          <p class="muted">Choose an example service and share only what is needed for a reply. This is a fictional business concept, not a real home-care provider.</p>
+          <div class="demo-privacy"><strong>Demo and privacy note</strong><br>This concept is fictional. When the site owner connects a Formspree inbox, messages will be sent to that configured inbox and processed by Formspree. Please do not include sensitive personal or access information.</div>
+        </div>
+        <form class="inquiry-form" id="inquiry-form" action="https://formspree.io/f/YOUR_FORM_ID" method="post" novalidate>
+          <div class="form-field"><label for="inquiry-name">Your name</label><input id="inquiry-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="name-hint"><small id="name-hint">Required</small></div>
+          <div class="form-field"><label for="inquiry-email">Email address</label><input id="inquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required><small>Required · We need this to reply</small></div>
+          <div class="form-field"><label for="inquiry-service">Service requested</label><select id="inquiry-service" name="service" required><option value="">Choose an example service</option><option>Regular home clean</option><option>Deep clean</option><option>Move-in / move-out clean</option><option>Other / not sure</option></select><small>Required</small></div>
+          <div class="form-field"><label for="inquiry-message">How can we help?</label><textarea id="inquiry-message" name="message" rows="5" maxlength="3000" required aria-describedby="message-hint"></textarea><small id="message-hint">Required · Up to 3,000 characters</small></div>
+          <div class="inquiry-trap" aria-hidden="true"><label for="inquiry-company">Leave this field empty</label><input id="inquiry-company" name="_gotcha" type="text" tabindex="-1" autocomplete="off"></div>
+          <div class="form-footer"><button class="demo-button inquiry-submit" type="submit">Send inquiry <span aria-hidden="true">↗</span></button><p class="form-status" id="form-status" role="status" aria-live="polite" aria-atomic="true">Form setup is pending. The site owner must connect a Formspree endpoint before messages can be delivered.</p></div>
+        </form>
+      </div>
+    </section>
       <div class="case-note"><strong>Built in this static concept:</strong> responsive service overview, example process, inquiry form and original CSS home illustration.<br><strong>Limits:</strong> no real service is available; business details are fictional; the inquiry form needs the site owner’s Formspree endpoint before delivery.</div>
     </section>
   </main>
