@@ -1,0 +1,10 @@
+.project-details{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px;margin:18px 0 20px;padding-top:15px;border-top:1px solid var(--line)}
+.project-details div{min-width:0}
+.project-details dt{font-size:10px;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:#315f49}
+.project-details dd{margin:3px 0 0;font-size:12px;line-height:1.45;color:var(--muted)}
+.skills-note{margin-top:22px;padding:20px;border-radius:12px;background:#e9efe7}
+.skills-note h3{font:22px var(--serif);margin:0 0 8px}
+.skills-note p{margin:0 0 10px;font-size:14px;color:var(--ink)}
+.skills-note small{display:block;color:var(--muted);font-size:12px}
+@media(max-width:430px){.project-details{gap:8px 11px}.project-details dd{font-size:11px}}
+
