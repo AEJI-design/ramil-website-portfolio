@@ -135,3 +135,24 @@ a{color:inherit}
 @media(max-width:430px){.demo-wrap{width:calc(100% - 26px)}.demo-brand{font-size:11px}.demo-nav{gap:12px;font-size:12px}.back-link{font-size:11px}.beauty-products{grid-template-columns:1fr}.beauty-products .product:last-child{grid-column:auto}.beauty-products .product-art{height:190px}.portfolio-art{height:285px}.portfolio-hero h1{font-size:clamp(54px,17vw,70px)}.portfolio-hero h1 span{font-size:.82em}.cafe-art{min-height:290px}.service-hero{padding-inline:16px}.service-hero>*{min-width:0}.service-hero p{overflow-wrap:anywhere}.service-hero .demo-button{max-width:100%;flex-wrap:nowrap;white-space:nowrap;font-size:12px;padding:12px 14px;gap:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+
+/* Neat & Kind inquiry form */
+.service .secondary-service-cta{margin-left:8px;background:transparent;color:var(--ink);border:1px solid #47735f}
+.inquiry-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:start}
+.inquiry-intro h2{font-size:clamp(36px,4vw,52px)}
+.demo-privacy{margin-top:22px;padding:16px 18px;border-left:3px solid #47735f;background:#e3ebe2;color:#34483d;font-size:13px}
+.inquiry-form{display:grid;gap:18px;padding:26px;background:#fff;border:1px solid #d5dfd6}
+.form-field{display:grid;gap:6px}
+.form-field label{font-size:13px;font-weight:750}
+.form-field input,.form-field select,.form-field textarea{width:100%;min-height:48px;padding:11px 12px;border:1px solid #829187;border-radius:3px;background:#fff;color:#1c3029;font:inherit}
+.form-field textarea{min-height:145px;resize:vertical}
+.form-field input:focus-visible,.form-field select:focus-visible,.form-field textarea:focus-visible{outline:3px solid #47735f;outline-offset:2px}
+.form-field small{font-size:12px;color:#596a61}
+.inquiry-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.form-footer{display:grid;gap:12px}
+.inquiry-submit{width:max-content;border:0;font:inherit;font-size:13px;font-weight:750;cursor:pointer}
+.inquiry-submit:disabled{opacity:.65;cursor:wait}
+.form-status{margin:0;color:#43564b;font-size:13px}
+.form-status[data-state="success"]{padding:12px;background:#e4efe4;color:#1c4d32}
+.form-status[data-state="error"]{padding:12px;background:#f9e8e4;color:#7a2e22}
+@media(max-width:760px){.inquiry-layout{grid-template-columns:1fr;gap:24px}.inquiry-form{padding:20px}.service .secondary-service-cta{margin:8px 0 0}}
